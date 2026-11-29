@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0045-jump-game-ii) |
 | [0066-plus-one](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0118-pascals-triangle) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0010-regular-expression-matching) |
+| [0045-jump-game-ii](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0119-pascals-triangle-ii) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/SHREYASHSAHA01/SOLUTIONS_LEET/tree/master/0045-jump-game-ii) |
 ## Manacher
 |  |
 | ------- |
